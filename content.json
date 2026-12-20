@@ -1,0 +1,72 @@
+{
+  "roster-1": {
+    "name": "EDR Skyy",
+    "handle": "@SkyyFN_",
+    "role": "Professional Fortnite Player",
+    "image": "",
+    "profile": "https://x.com/skyyfn_?s=11",
+    "secondary": "https://fortnitetracker.com/fortnite/profile/epic/Skyy%20Loves%20Jesus/matchmaking/overview"
+  },
+  "foundation-1": {
+    "name": "EDR Khronic",
+    "handle": "@khrxn1cfnbr",
+    "role": "Head of Technologies & Internal Affairs",
+    "profile": "https://guns.lol/khrxn1cfnbr"
+  },
+  "foundation-2": {
+    "name": "EDR Salz",
+    "handle": "@salz1x.",
+    "role": "Head of Public Relations & Community Affairs",
+    "profile": "https://www.tiktok.com/@forcesalz?_r=1&_t=ZP-9COMjsNPHVm"
+  },
+  "foundation-3": {
+    "name": "EDR Nate",
+    "handle": "@natereps_",
+    "role": "Head of Talent & Esports",
+    "profile": "https://x.com/NateReps"
+  },
+  "foundation-4": {
+    "name": "EDR Reflect",
+    "handle": "@reflectfn7",
+    "profile": "https://x.com/Reflectfn7",
+    "role": "Head of Strategics & Finance"
+  },
+  "foundation-5": {
+    "name": "EDR Eddy",
+    "handle": "@itseddy1x",
+    "role": "Head of Marketing",
+    "profile": ""
+  },
+  "foundation-6": {
+    "name": "EDR Zark",
+    "handle": "@ceozark",
+    "role": "Head of External Affairs",
+    "profile": "https://x.com/ceozark"
+  },
+  "foundation-7": {
+    "name": "EDR Alias",
+    "handle": "@ceo.alias",
+    "role": "Head of Operations",
+    "profile": "https://x.com/ceo_alias"
+  },
+  "foundation-8": {
+    "name": "EDR Rift",
+    "handle": "@cvsrift",
+    "profile": "https://x.com/CoachRift",
+    "role": "Head of Staff"
+  },
+  "foundation-9": {
+    "name": "EDR Swayy",
+    "handle": "@swaydoesmgmt",
+    "role": "Head of Community Analysis "
+  },
+  "news-1": {
+    "name": "Exceed Reality Official Launch Date",
+    "description": "Exceed Reality will build up to launch on January 1st of 2027! Get ready and stay tuned!",
+    "date": "12/20/2026"
+  },
+  "news-2": {
+    "name": "Skyy Joins Exceed Reality as a Professional Fortnite Player",
+    "description": "We are proud to welcome EDR Skyy to our professional Fortnite Roster!"
+  }
+}
